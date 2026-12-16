@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/admin", "destination": "/html/admin.html", "permanent": false },
+    { "source": "/admin.html", "destination": "/html/admin.html", "permanent": false }
+  ]
+}

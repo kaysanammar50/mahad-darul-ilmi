@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pondok Pesantren Darul Ilmi | معهد دار العلم</title>
+    <meta
+      name="description"
+      content="Profil Pondok Pesantren Darul Ilmi Batu Taba, Agam, Sumatera Barat. Pendidikan MTI, MTW, dan MTA berbasis Al-Qur'an, adab, dan ilmu."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              arabic: ['"Amiri"', 'serif'],
+            },
+            colors: {
+              pondok: {
+                deep: '#022C22',
+                dark: '#044E3B',
+                primary: '#065F46',
+                light: '#ECFDF5',
+                gold: '#D97706',
+                cream: '#FAF9F6',
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .islamic-pattern {
+        background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M32 4l8 12 14-2-4 14 10 10-14 4-2 14-12-8-12 8-2-14-14-4 10-10-4-14 14 2z'/%3E%3Ccircle cx='32' cy='32' r='8'/%3E%3C/g%3E%3C/svg%3E");
+      }
+      section[id] {
+        scroll-margin-top: 5.5rem;
+      }
+    </style>
+  </head>
+
+  <body class="bg-pondok-cream text-slate-800 antialiased selection:bg-pondok-primary selection:text-white">
+    <header class="sticky top-0 z-50 border-b border-slate-200/80 bg-white/90 backdrop-blur-lg shadow-[0_1px_12px_rgba(2,44,34,0.05)]">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-20 items-center justify-between gap-4">
+          <a href="#beranda" class="group flex items-center gap-3" aria-label="Beranda Darul Ilmi">
+            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-emerald-100 bg-pondok-light/70 p-1 shadow-sm transition group-hover:scale-105">
+              <img src="../image/image%20copy%205.png" alt="Logo Pondok Pesantren Darul Ilmi" class="h-full w-full object-contain" />
+            </div>
+            <div>
+              <span class="block font-arabic text-xs font-bold leading-none text-pondok-primary">معهد دار العلم</span>
+              <span class="block text-lg font-extrabold tracking-tight text-slate-900">DARUL ILMI</span>
+              <span class="block text-[11px] font-medium text-slate-500">Batu Taba – Kab. Agam</span>
+            </div>
+          </a>
+
+          <nav aria-label="Navigasi utama" class="hidden items-center gap-5 text-sm font-semibold text-slate-600 lg:flex">
+            <a href="#profil" class="rounded-lg px-2.5 py-1.5 transition hover:bg-emerald-50 hover:text-pondok-primary">Profil</a>
+            <a href="#visi-misi" class="rounded-lg px-2.5 py-1.5 transition hover:bg-emerald-50 hover:text-pondok-primary">Visi & Misi</a>
+            <a href="#program" class="rounded-lg px-2.5 py-1.5 transition hover:bg-emerald-50 hover:text-pondok-primary">Jenjang</a>
+            <a href="#jadwal" class="rounded-lg px-2.5 py-1.5 transition hover:bg-emerald-50 hover:text-pondok-primary">Jadwal</a>
+            <a href="#fasilitas" class="rounded-lg px-2.5 py-1.5 transition hover:bg-emerald-50 hover:text-pondok-primary">Fasilitas</a>
+            <a id="nav-kabar" href="#kabar" class="hidden rounded-lg px-2.5 py-1.5 transition hover:bg-emerald-50 hover:text-pondok-primary">Kabar & Galeri</a>
+            <a href="#info-psb" class="inline-flex items-center gap-2 rounded-xl bg-pondok-primary px-4 py-2.5 text-white shadow-sm shadow-emerald-900/20 transition hover:-translate-y-0.5 hover:bg-pondok-dark">
+              <span>Info PSB</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+          </nav>
+
+          <button
+            id="mobile-menu-button"
+            type="button"
+            class="rounded-xl border border-slate-200 p-2 text-slate-700 hover:bg-slate-100 focus:outline-none lg:hidden"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden border-t border-slate-200 bg-white px-4 pb-5 pt-3 text-sm font-semibold lg:hidden">
+        <div class="grid gap-1">
+          <a href="#profil" class="rounded-lg px-3 py-2.5 text-slate-700 hover:bg-emerald-50 hover:text-pondok-primary">Profil Pondok</a>
+          <a href="#visi-misi" class="rounded-lg px-3 py-2.5 text-slate-700 hover:bg-emerald-50 hover:text-pondok-primary">Visi & Misi</a>
+          <a href="#program" class="rounded-lg px-3 py-2.5 text-slate-700 hover:bg-emerald-50 hover:text-pondok-primary">Jenjang & Kurikulum</a>
+          <a href="#jadwal" class="rounded-lg px-3 py-2.5 text-slate-700 hover:bg-emerald-50 hover:text-pondok-primary">Jadwal Santri</a>
+          <a href="#fasilitas" class="rounded-lg px-3 py-2.5 text-slate-700 hover:bg-emerald-50 hover:text-pondok-primary">Fasilitas</a>
+          <a id="mobile-nav-kabar" href="#kabar" class="hidden rounded-lg px-3 py-2.5 text-slate-700 hover:bg-emerald-50 hover:text-pondok-primary">Kabar & Galeri</a>
+          <a href="#info-psb" class="mt-2 block rounded-xl bg-pondok-primary py-3 text-center text-white shadow-sm">Info & Poster PSB</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO SECTION -->
+      <section id="beranda" class="relative overflow-hidden bg-gradient-to-br from-pondok-deep via-pondok-dark to-emerald-900 py-12 text-white sm:py-16 lg:py-16">
+        <div class="islamic-pattern absolute inset-0"></div>
+        <div class="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-amber-400/15 blur-3xl"></div>
+        <div class="pointer-events-none absolute -bottom-32 -left-24 h-80 w-80 rounded-full bg-emerald-400/15 blur-3xl"></div>
+
+        <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
+            <div class="space-y-5 lg:col-span-7">
+              <div class="inline-flex items-center gap-2 rounded-full border border-emerald-300/25 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-emerald-100 backdrop-blur-sm">
+                <span class="h-2 w-2 rounded-full bg-amber-400"></span>
+                <span data-cms="hero.badge">Yayasan Darul Ilmi • Berdiri Sejak 2020</span>
+              </div>
+
+              <div>
+                <p data-cms="hero.arabic_title" class="mb-1.5 font-arabic text-3xl text-amber-300 drop-shadow-sm sm:text-4xl">معهد دار العلم</p>
+                <h1 class="text-3xl font-extrabold leading-[1.14] tracking-tight sm:text-5xl lg:text-[3.1rem]">
+                  <span data-cms="hero.title_prefix">Pondok Pesantren</span>
+                  <span data-cms="hero.title_highlight" class="bg-gradient-to-r from-emerald-200 to-amber-200 bg-clip-text text-transparent">Darul Ilmi</span>
+                </h1>
+                <p data-cms="hero.tagline" class="mt-3.5 border-l-4 border-amber-400/80 pl-4 text-base font-medium italic text-emerald-100/95 sm:text-lg">
+                  “Tempat Menuntut Ilmu, Membentuk Adab, dan Menyiapkan Generasi.”
+                </p>
+              </div>
+
+              <p data-cms="hero.description" class="max-w-2xl text-sm leading-relaxed text-slate-200/95 sm:text-base">
+                Lembaga pendidikan Islam di Batu Taba, Kabupaten Agam yang memadukan pendidikan Al-Qur'an,
+                ilmu diniyyah, pembinaan adab, kedisiplinan, serta pendidikan umum secara terarah untuk
+                jenjang MTI, MTW (Putra & Putri), dan MTA (Putra).
+              </p>
+
+              <div class="flex flex-wrap gap-3.5 pt-1">
+                <a href="#info-psb" class="inline-flex items-center gap-2 rounded-xl bg-pondok-gold px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-amber-900/30 transition hover:-translate-y-0.5 hover:bg-amber-600">
+                  <span>Lihat Poster & Info PSB</span>
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </a>
+                <a href="#profil" class="inline-flex items-center gap-2 rounded-xl border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/20">
+                  <span>Mengenal Darul Ilmi</span>
+                </a>
+              </div>
+
+              <div id="hero-stats" class="grid grid-cols-3 gap-3 border-t border-white/15 pt-4 text-xs sm:max-w-lg sm:text-sm">
+                <div>
+                  <p class="font-extrabold text-amber-300">3 Jenjang</p>
+                  <p class="text-slate-300">MTI · MTW · MTA</p>
+                </div>
+                <div>
+                  <p class="font-extrabold text-emerald-200">Tahfizh & Adab</p>
+                  <p class="text-slate-300">Al-Qur'an & Diniyyah</p>
+                </div>
+                <div>
+                  <p class="font-extrabold text-white">Asrama & Full Day</p>
+                  <p class="text-slate-300">Lingkungan Kondusif</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="overflow-hidden rounded-3xl border border-white/20 bg-white/10 p-5 shadow-2xl backdrop-blur-md sm:p-6">
+                <div id="hero-photos-preview" class="mb-4 grid grid-cols-3 gap-2">
+                  <button type="button" data-lightbox-src="../Mushalla.jfif.jpeg" data-lightbox-title="Mushalla Darul Ilmi" class="group relative overflow-hidden rounded-xl ring-1 ring-white/25">
+                    <img src="../Mushalla.jfif.jpeg" alt="Mushalla Darul Ilmi" class="h-20 w-full object-cover transition duration-300 group-hover:scale-105" />
+                  </button>
+                  <button type="button" data-lightbox-src="../Kelas%202.jfif.jpeg" data-lightbox-title="Ruang Kelas Darul Ilmi" class="group relative overflow-hidden rounded-xl ring-1 ring-white/25">
+                    <img src="../Kelas%202.jfif.jpeg" alt="Kelas Darul Ilmi" class="h-20 w-full object-cover transition duration-300 group-hover:scale-105" />
+                  </button>
+                  <button type="button" data-lightbox-src="../Asrama%203.jfif.jpeg" data-lightbox-title="Asrama Santri Darul Ilmi" class="group relative overflow-hidden rounded-xl ring-1 ring-white/25">
+                    <img src="../Asrama%203.jfif.jpeg" alt="Asrama Darul Ilmi" class="h-20 w-full object-cover transition duration-300 group-hover:scale-105" />
+                  </button>
+                </div>
+
+                <h2 class="border-b border-white/15 pb-3 text-base font-bold text-amber-300 sm:text-lg">
+                  Ringkasan Program Pendidikan
+                </h2>
+
+                <div id="hero-program-summary" class="mt-4 space-y-2.5 text-sm">
+                  <div class="flex items-start gap-3 rounded-xl bg-white/5 p-3">
+                    <span class="shrink-0 rounded-lg bg-emerald-500/25 px-2.5 py-1 text-xs font-extrabold text-emerald-200 ring-1 ring-emerald-300/20">MTW</span>
+                    <div>
+                      <p class="font-bold text-white">Setingkat SMP (Putra & Putri)</p>
+                      <p class="mt-0.5 text-xs text-slate-300">Putra: Sistem Asrama • Putri: Full Day (Non-Asrama)</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 rounded-xl bg-white/5 p-3">
+                    <span class="shrink-0 rounded-lg bg-amber-500/25 px-2.5 py-1 text-xs font-extrabold text-amber-200 ring-1 ring-amber-300/20">MTA</span>
+                    <div>
+                      <p class="font-bold text-white">Setingkat SMA (Khusus Putra)</p>
+                      <p class="mt-0.5 text-xs text-slate-300">Sistem Asrama (Mukim) & Pembinaan Kader</p>
+                    </div>
+                  </div>
+                  <div class="flex items-start gap-3 rounded-xl bg-white/5 p-3">
+                    <span class="shrink-0 rounded-lg bg-white/15 px-2.5 py-1 text-xs font-extrabold text-white ring-1 ring-white/20">MTI</span>
+                    <div>
+                      <p class="font-bold text-white">Madrasah Tahfizh Ibtidaiyah</p>
+                      <p class="mt-0.5 text-xs text-slate-300">Jenjang pendidikan dasar setingkat SD</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-4 flex items-center justify-between border-t border-white/15 pt-3.5 text-xs text-slate-200">
+                  <span class="inline-flex items-center gap-1.5">
+                    <svg class="h-4 w-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a2 2 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    <span data-cms="hero.location_label">Batu Taba, Ampek Angkek, Agam</span>
+                  </span>
+                  <a data-cms-href="hero.maps_url" href="https://maps.google.com/?q=Mushalla+dan+Ma'had+Darul+Ilmi+Batu+Taba" target="_blank" rel="noopener" class="font-semibold text-amber-300 hover:underline">
+                    Buka Maps →
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROFIL SECTION -->
+      <section id="profil" class="py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="grid items-start gap-12 lg:grid-cols-12">
+            <div class="space-y-5 lg:col-span-6">
+              <span data-cms="profil.badge" class="inline-flex items-center gap-2 rounded-full bg-pondok-light px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-pondok-primary ring-1 ring-emerald-200">
+                Mengenal Darul Ilmi
+              </span>
+              <h2 data-cms="profil.heading" class="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">
+                Membangun Lingkungan Ilmu, Adab, dan Kemandirian
+              </h2>
+
+              <div id="profil-paragraphs" class="space-y-4 text-sm leading-relaxed text-slate-600 sm:text-base">
+                <p>
+                  Pondok Pesantren Darul Ilmi merupakan lembaga pendidikan Islam yang berupaya menghadirkan lingkungan pendidikan yang memadukan pendidikan agama, Al-Qur'an, akhlak, kedisiplinan, kemandirian, serta pendidikan umum secara seimbang.
+                </p>
+                <p>
+                  Darul Ilmi tidak hanya mengarahkan santri untuk sekadar memahami ilmu secara teoritis, tetapi juga berusaha membentuk kebiasaan dan karakter islami yang tercermin dalam kehidupan sehari-hari.
+                </p>
+                <p>
+                  Di dalam lingkungan pondok, santri dibimbing secara bertahap untuk menjaga ibadah, menghormati guru dan sesama, hidup disiplin mengikuti jadwal, serta bertanggung jawab atas amanah pribadinya.
+                </p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-lg shadow-slate-200/50">
+                <div class="flex items-center justify-between bg-gradient-to-r from-pondok-dark to-pondok-primary px-6 py-4 text-white">
+                  <div class="flex items-center gap-2.5">
+                    <svg class="h-5 w-5 text-amber-300" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                    </svg>
+                    <h3 class="text-base font-bold">Identitas Resmi Lembaga</h3>
+                  </div>
+                  <span class="rounded-full bg-white/15 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-100">Profil Resmi</span>
+                </div>
+
+                <div class="divide-y divide-slate-100 text-sm">
+                  <div class="grid grid-cols-3 gap-2 px-6 py-3.5 transition hover:bg-slate-50/70">
+                    <span class="font-medium text-slate-500">Nama Pondok</span>
+                    <span data-cms="profil.identitas.nama_pondok" class="col-span-2 font-bold text-slate-900">Pondok Pesantren Darul Ilmi</span>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 px-6 py-3.5 transition hover:bg-slate-50/70">
+                    <span class="font-medium text-slate-500">Nama Arab</span>
+                    <span data-cms="profil.identitas.nama_arab" class="col-span-2 font-arabic text-xl font-bold text-pondok-primary">معهد دار العلم</span>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 px-6 py-3.5 transition hover:bg-slate-50/70">
+                    <span class="font-medium text-slate-500">Naungan</span>
+                    <span data-cms="profil.identitas.naungan" class="col-span-2 font-semibold text-slate-800">Yayasan Darul Ilmi</span>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 px-6 py-3.5 transition hover:bg-slate-50/70">
+                    <span class="font-medium text-slate-500">Pimpinan / Pembina</span>
+                    <span data-cms="profil.identitas.pimpinan" class="col-span-2 font-semibold text-slate-800">Ustadz Fahmi Abu Abdul Halim</span>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 px-6 py-3.5 transition hover:bg-slate-50/70">
+                    <span class="font-medium text-slate-500">Tahun Berdiri</span>
+                    <span data-cms="profil.identitas.tahun_berdiri" class="col-span-2 font-semibold text-slate-800">2020</span>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 px-6 py-3.5 transition hover:bg-slate-50/70">
+                    <span class="font-medium text-slate-500">Jenjang</span>
+                    <span data-cms="profil.identitas.jenjang" class="col-span-2 font-semibold text-slate-800">MTI • MTW (Putra & Putri) • MTA (Putra)</span>
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 px-6 py-3.5 transition hover:bg-slate-50/70">
+                    <span class="font-medium text-slate-500">Alamat</span>
+                    <span data-cms="profil.identitas.alamat" class="col-span-2 text-slate-700">
+                      Jl. Raya Panca, Batu Taba, Kec. Ampek Angkek, Kab. Agam – Sumatera Barat
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISI & MISI SECTION -->
+      <section id="visi-misi" class="border-y border-slate-200/70 bg-white py-20">
+        <div class="mx-auto max-w-7xl space-y-16 px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-4xl space-y-5 text-center">
+            <span class="inline-block rounded-full bg-pondok-light px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-pondok-primary ring-1 ring-emerald-200">
+              Arah Pendidikan
+            </span>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">Visi & Misi Darul Ilmi</h2>
+
+            <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-pondok-deep via-pondok-dark to-emerald-900 p-7 text-white shadow-xl shadow-emerald-950/15 sm:p-10">
+              <div class="islamic-pattern absolute inset-0"></div>
+              <div class="relative">
+                <p class="mb-3 text-xs font-bold uppercase tracking-[0.22em] text-amber-300">Visi Pondok</p>
+                <p data-cms="visi_misi.visi" class="text-lg font-bold leading-relaxed sm:text-2xl">
+                  “Membentuk generasi muslim yang berilmu, beriman, berakhlak mulia, mandiri, disiplin,
+                  serta mampu mengamalkan ilmu dalam kehidupan.”
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div id="misi-grid" class="grid gap-4 md:grid-cols-2 lg:grid-cols-4"></div>
+
+          <div class="pt-4">
+            <div class="mx-auto mb-10 max-w-2xl text-center">
+              <h3 data-cms="visi_misi.pillars_heading" class="text-xl font-extrabold text-slate-900 sm:text-2xl">Apa yang Kami Tanamkan Kepada Santri?</h3>
+              <p data-cms="visi_misi.pillars_subtitle" class="mt-2 text-sm text-slate-600">
+                Bukan hanya berorientasi pada “apa yang diketahui santri”, tetapi juga “bagaimana santri bersikap dan mengamalkannya”.
+              </p>
+            </div>
+
+            <div id="pillars-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROGRAM & KURIKULUM -->
+      <section id="program" class="py-20">
+        <div class="mx-auto max-w-7xl space-y-14 px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <span data-cms="program.badge" class="inline-block rounded-full bg-pondok-light px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-pondok-primary ring-1 ring-emerald-200">
+              Sistem & Kurikulum
+            </span>
+            <h2 data-cms="program.heading" class="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">Jenjang & Kurikulum Pendidikan</h2>
+            <p data-cms="program.subtitle" class="mt-2 text-sm text-slate-600">
+              Program MTI, MTW, dan MTA memadukan pembelajaran Al-Qur'an, ilmu diniyyah, dan pendidikan umum sesuai jenjang.
+            </p>
+          </div>
+
+          <div id="jenjang-grid" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+          <div id="kurikulum-grid" class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4"></div>
+        </div>
+      </section>
+
+      <!-- JADWAL SANTRI SECTION -->
+      <section id="jadwal" class="border-y border-slate-200/70 bg-white py-20">
+        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto mb-10 max-w-2xl text-center">
+            <span class="inline-block rounded-full bg-pondok-light px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-pondok-primary ring-1 ring-emerald-200">
+              Sehari Bersama Santri
+            </span>
+            <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">Jadwal Kegiatan Harian</h2>
+            <p class="mt-2 text-sm text-slate-600">
+              Pilih kategori santri di bawah ini untuk melihat alur kegiatan harian masing-masing program.
+            </p>
+
+            <div class="mt-6 inline-flex rounded-2xl border border-slate-200 bg-slate-100 p-1.5 shadow-inner">
+              <button
+                type="button"
+                data-schedule-tab="putra"
+                class="rounded-xl bg-pondok-primary px-5 py-2.5 text-xs font-bold text-white shadow-sm transition sm:text-sm"
+              >
+                Santri Putra (Asrama MTW & MTA)
+              </button>
+              <button
+                type="button"
+                data-schedule-tab="putri"
+                class="rounded-xl px-5 py-2.5 text-xs font-bold text-slate-600 transition hover:text-slate-900 sm:text-sm"
+              >
+                Santri Putri (Full Day MTW)
+              </button>
+            </div>
+          </div>
+
+          <div id="schedule-putra" class="overflow-hidden rounded-3xl border border-slate-200 bg-pondok-cream shadow-sm">
+            <div class="flex items-center justify-between bg-gradient-to-r from-pondok-dark to-pondok-primary px-6 py-4 text-white">
+              <span data-cms="jadwal.putra_title" class="text-sm font-bold sm:text-base">Jadwal Santri Putra (Sistem Asrama)</span>
+              <span data-cms="jadwal.putra_badge" class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold">Mukim 24 Jam</span>
+            </div>
+            <div id="schedule-putra-list" class="divide-y divide-slate-200/80 text-sm"></div>
+          </div>
+
+          <div id="schedule-putri" class="hidden overflow-hidden rounded-3xl border border-slate-200 bg-pondok-cream shadow-sm">
+            <div class="flex items-center justify-between bg-gradient-to-r from-amber-700 to-pondok-gold px-6 py-4 text-white">
+              <span data-cms="jadwal.putri_title" class="text-sm font-bold sm:text-base">Jadwal Santri Putri (Sistem Full Day)</span>
+              <span data-cms="jadwal.putri_badge" class="rounded-full bg-white/20 px-3 py-1 text-xs font-semibold">Non-Asrama (07.30 – 17.00)</span>
+            </div>
+            <div id="schedule-putri-list" class="divide-y divide-slate-200/80 text-sm"></div>
+          </div>
+
+          <p data-cms="jadwal.catatan" class="mt-5 text-center text-xs text-slate-500">
+            *Prinsip Pengasuhan: Mendidik, membimbing, mengarahkan, dan membina — bukan sekadar mengawasi.
+          </p>
+        </div>
+      </section>
+
+      <!-- FASILITAS SECTION -->
+      <section id="fasilitas" class="py-20">
+        <div class="mx-auto max-w-7xl space-y-12 px-4 sm:px-6 lg:px-8">
+          <div class="mx-auto max-w-2xl text-center">
+            <span data-cms="fasilitas.badge" class="inline-block rounded-full bg-pondok-light px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-pondok-primary ring-1 ring-emerald-200">
+              Sarana & Prasarana
+            </span>
+            <h2 data-cms="fasilitas.heading" class="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">Fasilitas Pondok Pesantren</h2>
+            <p data-cms="fasilitas.subtitle" class="mt-2 text-sm text-slate-600">
+              Lingkungan belajar dan asrama yang mendukung kenyamanan ibadah, pembelajaran, dan kesehatan santri.
+            </p>
+          </div>
+
+          <div id="fasilitas-cards" class="grid gap-4 text-sm sm:grid-cols-2 lg:grid-cols-5"></div>
+          <div id="fasilitas-photos" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+        </div>
+      </section>
+
+      <!-- KABAR & PENGUMUMAN DINAMIS (SUPABASE) -->
+      <section id="kabar" class="border-t border-slate-200/70 bg-white py-20" hidden>
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span class="inline-block rounded-full bg-pondok-light px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-pondok-primary ring-1 ring-emerald-200">
+                Kabar Darul Ilmi
+              </span>
+              <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">Berita & Pengumuman</h2>
+            </div>
+            <div id="kabar-filters" class="inline-flex rounded-xl border border-slate-200 bg-slate-100 p-1 text-xs font-bold">
+              <button type="button" data-kabar-filter="all" class="rounded-lg bg-pondok-primary px-3.5 py-2 text-white shadow-sm transition">Semua</button>
+              <button type="button" data-kabar-filter="berita" class="rounded-lg px-3.5 py-2 text-slate-600 transition hover:text-slate-900">Berita</button>
+              <button type="button" data-kabar-filter="pengumuman" class="rounded-lg px-3.5 py-2 text-slate-600 transition hover:text-slate-900">Pengumuman</button>
+            </div>
+          </div>
+          <div id="kabar-list" class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
+        </div>
+      </section>
+
+      <!-- GALERI KEGIATAN DINAMIS (SUPABASE) -->
+      <section id="galeri-dinamis" class="border-t border-slate-200/70 py-20" hidden>
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <span class="inline-block rounded-full bg-pondok-light px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-pondok-primary ring-1 ring-emerald-200">
+              Cerita dari Pondok
+            </span>
+            <h2 class="mt-3 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl">Galeri Kegiatan</h2>
+          </div>
+          <div id="galeri-dinamis-list" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+        </div>
+      </section>
+
+      <!-- INFO PSB SECTION -->
+      <section id="info-psb" class="relative overflow-hidden bg-gradient-to-br from-pondok-deep via-pondok-dark to-emerald-900 py-20 text-white">
+        <div class="islamic-pattern absolute inset-0"></div>
+        <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <div class="grid items-center gap-10 lg:grid-cols-12">
+            <div class="lg:col-span-5">
+              <div class="mb-3 grid grid-cols-2 gap-2 rounded-2xl border border-white/15 bg-white/10 p-1.5 backdrop-blur-sm sm:grid-cols-4" role="tablist" aria-label="Pilih poster PSB">
+                <button type="button" role="tab" aria-selected="false" aria-controls="psb-poster" data-psb-poster="mti" class="rounded-xl px-2 py-2.5 text-xs font-bold text-white/80 transition hover:bg-white/10 sm:text-sm">MTI</button>
+                <button type="button" role="tab" aria-selected="true" aria-controls="psb-poster" data-psb-poster="mtw-putra" class="rounded-xl bg-white px-2 py-2.5 text-xs font-bold text-pondok-primary shadow-sm transition sm:text-sm">MTW Putra</button>
+                <button type="button" role="tab" aria-selected="false" aria-controls="psb-poster" data-psb-poster="mtw-putri" class="rounded-xl px-2 py-2.5 text-xs font-bold text-white/80 transition hover:bg-white/10 sm:text-sm">MTW Putri</button>
+                <button type="button" role="tab" aria-selected="false" aria-controls="psb-poster" data-psb-poster="mta-putra" class="rounded-xl px-2 py-2.5 text-xs font-bold text-white/80 transition hover:bg-white/10 sm:text-sm">MTA Putra</button>
+              </div>
+              <button id="psb-poster" type="button" role="tabpanel" aria-label="Perbesar poster PSB" class="group block w-full overflow-hidden rounded-3xl border border-white/20 bg-white/10 p-2.5 shadow-2xl backdrop-blur-sm">
+                <img id="psb-poster-image" src="../image/image.png" alt="Poster PSB MTW Darul Ilmi untuk santri putra" class="mx-auto max-h-[min(70vh,40rem)] w-full rounded-2xl object-contain transition duration-300 group-hover:scale-[1.01]" />
+                <span id="psb-poster-caption" class="block px-2 py-3 text-center text-sm font-bold text-white">MTW Putra · klik untuk perbesar</span>
+              </button>
+            </div>
+
+            <div class="space-y-6 lg:col-span-7">
+              <span data-cms="psb.badge" class="inline-block rounded-full bg-amber-500/20 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-amber-300 ring-1 ring-amber-400/30">
+                Penerimaan Santri Baru (PSB)
+              </span>
+
+              <h2 data-cms="psb.heading" class="text-2xl font-extrabold leading-tight sm:text-4xl">
+                Mari Bergabung Bersama Keluarga Besar Darul Ilmi
+              </h2>
+
+              <p data-cms="psb.description" class="text-sm leading-relaxed text-slate-200 sm:text-base">
+                Kepada para orang tua dan wali santri, kami memahami bahwa menitipkan putra-putri untuk menempuh pendidikan di pesantren merupakan amanah besar. InsyaAllah Darul Ilmi berkomitmen memberikan pembinaan ilmu, adab, dan lingkungan yang kondusif sesuai tahap perkembangan santri.
+              </p>
+
+              <div class="grid gap-4 pt-2 sm:grid-cols-2">
+                <div class="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm">
+                  <p class="text-xs font-semibold text-emerald-200">Pendaftaran Online</p>
+                  <p data-cms="psb.form_label" class="mt-1 text-sm font-bold text-white">Formulir Resmi Google Forms</p>
+                </div>
+                <div class="rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-sm">
+                  <p class="text-xs font-semibold text-emerald-200">Narahubung / Info Biaya</p>
+                  <p data-cms="psb.contact_display" class="mt-1 text-sm font-bold text-white">0822-1143-4929 (Admin PSB)</p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap gap-4 pt-3">
+                <a data-cms-href="psb.form_url" href="https://forms.gle/rfK9kX815URC43Hy7" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-xl bg-pondok-gold px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-amber-950/30 transition hover:-translate-y-0.5 hover:bg-amber-600">
+                  <span>Isi Formulir Pendaftaran</span>
+                  <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </a>
+                <a id="psb-wa-link" href="https://wa.me/6282211434929?text=Assalamu'alaikum%20Admin%20Ma'had%20Darul%20Ilmi,%20saya%20ingin%20bertanya%20informasi%20PSB." target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-emerald-950/30 transition hover:-translate-y-0.5 hover:bg-emerald-500">
+                  <span>Chat WhatsApp Admin</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-slate-950 py-14 text-sm text-slate-400">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid gap-10 border-b border-slate-800 pb-10 md:grid-cols-3">
+          <div>
+            <img src="../image/image%20copy%204.png" alt="Logo Yayasan Darul Ilmi Batu Taba" class="mb-4 h-20 w-20 rounded-2xl bg-white object-contain p-2 shadow-sm" loading="lazy" />
+            <p class="font-arabic text-2xl text-emerald-400">معهد دار العلم</p>
+            <p class="mt-1 text-lg font-bold text-white">Pondok Pesantren Darul Ilmi</p>
+            <p data-cms="footer.tagline" class="mt-2 text-xs leading-relaxed text-slate-400">
+              Di bawah naungan Yayasan Darul Ilmi. Tempat Menuntut Ilmu, Membentuk Adab, dan Menyiapkan Generasi.
+            </p>
+          </div>
+
+          <div>
+            <p class="mb-3 font-bold text-white">Alamat Lokasi</p>
+            <p data-cms="footer.alamat" class="text-xs leading-relaxed">
+              Jl. Raya Panca, Nagari Batu Taba, Kec. Ampek Angkek, Kab. Agam, Sumatera Barat.
+            </p>
+            <a data-cms-href="hero.maps_url" href="https://maps.google.com/?q=Mushalla+dan+Ma'had+Darul+Ilmi+Batu+Taba" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400 hover:underline">
+              <span>Lihat Titik Lokasi di Google Maps →</span>
+            </a>
+          </div>
+
+          <div>
+            <p class="mb-3 font-bold text-white">Kontak & Informasi</p>
+            <p class="text-xs">WhatsApp PSB: <strong data-cms="footer.whatsapp_display" class="text-white">0822-1143-4929</strong></p>
+            <p class="mt-1.5 text-xs">Pimpinan/Pembina: <span data-cms="footer.pimpinan">Ustadz Fahmi Abu Abdul Halim</span></p>
+          </div>
+        </div>
+
+        <div class="flex flex-col items-center justify-between gap-3 pt-6 text-xs text-slate-500 sm:flex-row">
+          <p>&copy; <span id="current-year"></span> Pondok Pesantren Darul Ilmi (Yayasan Darul Ilmi). Hak Cipta Dilindungi.</p>
+          <a href="./admin.html" class="rounded-lg border border-slate-800 px-3 py-1.5 text-slate-400 transition hover:border-emerald-700 hover:text-emerald-400">Login Admin CMS</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP CTA -->
+    <a id="floating-wa-link" href="https://wa.me/6282211434929?text=Assalamu'alaikum%20Admin%20Ma'had%20Darul%20Ilmi,%20saya%20ingin%20bertanya%20informasi%20PSB." target="_blank" rel="noopener" aria-label="Chat WhatsApp Admin PSB" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-emerald-600 px-4 py-3 text-xs font-bold text-white shadow-xl shadow-emerald-950/30 transition hover:-translate-y-0.5 hover:bg-emerald-500 sm:text-sm">
+      <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5L2 22l5.156-1.344c1.469.797 3.141 1.219 4.875 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.453 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.656-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219s.797-2.281 1.078-2.594c.281-.313.609-.391.813-.391.203 0 .406 0 .578.016.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.328-.313.516-.156.188-.328.406-.469.547-.156.156-.313.328-.141.641.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.203.797-.922 1.016-1.234.219-.313.422-.266.703-.156.281.109 1.813.859 2.125 1.016.313.156.516.234.594.359.078.125.078.734-.172 1.438z" />
+      </svg>
+      <span class="hidden sm:inline">Tanya PSB (WA)</span>
+    </a>
+
+    <!-- LIGHTBOX MODAL UNTUK FOTO FASILITAS, POSTER & GALERI -->
+    <div id="lightbox-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/85 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+      <div class="relative max-h-[92vh] w-full max-w-4xl overflow-hidden rounded-3xl bg-slate-900 shadow-2xl ring-1 ring-white/15">
+        <button id="lightbox-close" type="button" aria-label="Tutup pratinjau gambar" class="absolute right-3 top-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-slate-950/75 text-white transition hover:bg-slate-800">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+        <img id="lightbox-img" src="" alt="" class="max-h-[76vh] w-full bg-slate-950 object-contain" />
+        <div class="flex items-center justify-between gap-4 px-5 py-3.5 text-white">
+          <div>
+            <p id="lightbox-title" class="text-sm font-bold sm:text-base"></p>
+            <p id="lightbox-desc" class="mt-0.5 text-xs text-slate-300"></p>
+          </div>
+          <a id="lightbox-raw-link" href="#" target="_blank" rel="noopener" class="shrink-0 rounded-xl bg-white/10 px-3 py-1.5 text-xs font-semibold text-emerald-200 hover:bg-white/20">Buka Ukuran Penuh ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL BACA BERITA / PENGUMUMAN -->
+    <div id="news-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-950/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="news-modal-title">
+      <div class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl bg-white shadow-2xl">
+        <button id="news-modal-close" type="button" aria-label="Tutup berita" class="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-700 transition hover:bg-slate-200">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+        </button>
+        <img id="news-modal-image" src="" alt="" class="hidden max-h-72 w-full object-cover" />
+        <div class="p-6 sm:p-8">
+          <p id="news-modal-meta" class="text-xs font-bold uppercase tracking-wider text-pondok-primary"></p>
+          <h3 id="news-modal-title" class="mt-2 text-xl font-extrabold text-slate-900 sm:text-2xl"></h3>
+          <p id="news-modal-excerpt" class="mt-3 text-sm font-medium text-slate-600"></p>
+          <div id="news-modal-body" class="mt-4 whitespace-pre-line border-t border-slate-100 pt-4 text-sm leading-relaxed text-slate-700"></div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const currentYear = document.getElementById('current-year');
+      if (currentYear) currentYear.textContent = new Date().getFullYear();
+
+      const mobileMenuButton = document.getElementById('mobile-menu-button');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuButton && mobileMenu) {
+        mobileMenuButton.addEventListener('click', () => {
+          const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
+          mobileMenuButton.setAttribute('aria-expanded', String(!isExpanded));
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            mobileMenuButton.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      window.psbPosters = {
+        mti: { src: '../image/image copy 3.png', alt: 'Poster PSB MTI Darul Ilmi', label: 'MTI' },
+        'mtw-putra': { src: '../image/image.png', alt: 'Poster PSB MTW Putra Darul Ilmi', label: 'MTW Putra' },
+        'mtw-putri': { src: '../image/image copy.png', alt: 'Poster PSB MTW Putri Darul Ilmi', label: 'MTW Putri' },
+        'mta-putra': { src: '../image/image copy 2.png', alt: 'Poster PSB MTA Putra Darul Ilmi', label: 'MTA Putra' },
+      };
+      const psbPosterTabs = document.querySelectorAll('[data-psb-poster]');
+      const psbPosterBtn = document.getElementById('psb-poster');
+      const psbPosterImage = document.getElementById('psb-poster-image');
+      const psbPosterCaption = document.getElementById('psb-poster-caption');
+
+      window.selectPsbPoster = (key) => {
+        const poster = window.psbPosters[key];
+        if (!poster || !psbPosterBtn || !psbPosterImage || !psbPosterCaption) return;
+        psbPosterTabs.forEach((item) => {
+          const isActive = item.dataset.psbPoster === key;
+          item.setAttribute('aria-selected', String(isActive));
+          item.classList.toggle('bg-white', isActive);
+          item.classList.toggle('text-pondok-primary', isActive);
+          item.classList.toggle('shadow-sm', isActive);
+          item.classList.toggle('text-white/80', !isActive);
+          item.classList.toggle('bg-white/10', !isActive);
+        });
+        psbPosterImage.src = poster.src;
+        psbPosterImage.alt = poster.alt;
+        psbPosterCaption.textContent = `${poster.label} · klik untuk perbesar`;
+      };
+
+      psbPosterTabs.forEach((tab) => tab.addEventListener('click', () => window.selectPsbPoster(tab.dataset.psbPoster)));
+
+      const scheduleButtons = document.querySelectorAll('[data-schedule-tab]');
+      const schedulePanels = {
+        putra: document.getElementById('schedule-putra'),
+        putri: document.getElementById('schedule-putri'),
+      };
+      scheduleButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+          const target = button.dataset.scheduleTab;
+          if (!target || !schedulePanels[target]) return;
+          Object.entries(schedulePanels).forEach(([key, panel]) => panel.classList.toggle('hidden', key !== target));
+          scheduleButtons.forEach((item) => {
+            const isActive = item === button;
+            item.className = isActive
+              ? 'rounded-xl bg-pondok-primary px-5 py-2.5 text-xs font-bold text-white shadow-sm transition sm:text-sm'
+              : 'rounded-xl px-5 py-2.5 text-xs font-bold text-slate-600 transition hover:text-slate-900 sm:text-sm';
+          });
+        });
+      });
+
+      const lightbox = document.getElementById('lightbox-modal');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxDesc = document.getElementById('lightbox-desc');
+      const lightboxRawLink = document.getElementById('lightbox-raw-link');
+
+      window.openLightbox = (src, title = '', desc = '') => {
+        if (!lightbox || !lightboxImg) return;
+        lightboxImg.src = src;
+        lightboxImg.alt = title;
+        lightboxTitle.textContent = title;
+        lightboxDesc.textContent = desc;
+        if (lightboxRawLink) lightboxRawLink.href = src;
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      };
+      const closeLightbox = () => {
+        lightbox?.classList.add('hidden');
+        lightbox?.classList.remove('flex');
+      };
+      document.getElementById('lightbox-close')?.addEventListener('click', closeLightbox);
+      lightbox?.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+      document.querySelectorAll('[data-lightbox-src]').forEach((el) => {
+        el.addEventListener('click', () => window.openLightbox(el.dataset.lightboxSrc, el.dataset.lightboxTitle));
+      });
+      psbPosterBtn?.addEventListener('click', () => {
+        const activeTab = document.querySelector('[data-psb-poster][aria-selected="true"]');
+        const poster = window.psbPosters[activeTab?.dataset.psbPoster || 'mtw-putra'];
+        if (poster) window.openLightbox(poster.src, `Poster PSB — ${poster.label}`);
+      });
+
+      const newsModal = document.getElementById('news-modal');
+      const closeNewsModal = () => {
+        newsModal?.classList.add('hidden');
+        newsModal?.classList.remove('flex');
+      };
+      document.getElementById('news-modal-close')?.addEventListener('click', closeNewsModal);
+      newsModal?.addEventListener('click', (e) => { if (e.target === newsModal) closeNewsModal(); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closeLightbox();
+          closeNewsModal();
+        }
+      });
+    </script>
+    <script type="module" src="./site-content.js"></script>
+  </body>
+</html>
